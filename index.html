@@ -1,0 +1,127 @@
+<html>
+    <head>
+        <title>Home Page</title>
+    </head>
+
+    <style>
+    .navbar {
+        position: sticky;
+        top: 0;
+        background-color: #f5efe6;
+        padding: 15px 0;
+        text-align: center;
+        z-index: 1000;
+    }
+
+    .navbar a {
+        margin: 0 15px;
+        text-decoration: none;
+        color: #5a4633;
+        font-weight: bold;
+    }
+
+    .navbar a:hover {
+        color: #8b5e3c;
+    }
+
+    .sticky-marquee {
+        position: sticky;
+        top: 0;
+        z-index: 999;
+    }
+</style>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+    <body style="margin:0; font-family:Arial; background-image: url(imagess/wallpaperbackg.png);">
+
+
+        <a href="#top"></a>
+
+    <!-- NAVIGATION BAR -->
+    <div class="navbar" style="background-color:#6f4e37; padding:15px; ">
+        <a href="index.html" style="color:white; margin:20px; font-weight:bold; text-decoration:none;">HOME</a>
+        <a href="biodataa.html" style="color:white; margin:20px; font-weight:bold; text-decoration:none;">BIODATA</a>
+        <a href="educationn.html" style="color:white; margin:20px; font-weight:bold; text-decoration:none;">EDUCATION</a>
+        <a href="familyy.html" style="color:white; margin:20px; font-weight:bold; text-decoration:none;">FAMILY</a>
+        <a href="galleryy.html" style="color:white; margin:20px; font-weight:bold; text-decoration:none;">GALLERY</a>
+        <a href="contactt.html" style="color:white; margin:20px; font-weight:bold; text-decoration:none;">CONTACT</a>
+    </div>
+
+ <div style="height:80px;"></div>
+
+<br><br><br>
+<!-- CONTENT USING TABLE ONLY -->
+<table width="80%" align="center" >
+    <tr>
+        <!-- TEXT -->
+        <td width="60%">
+
+            <p style="color:#5a4633; font-family:'Dancing Script', cursive; font-size: 50;"> Hello, Welcome to my website! </p>
+
+            <p style="color:#5a4633; font-size:18px; line-height:1.6;">
+               This is my first website, you are feel free to navigate through my profile to learn
+                about my academic background, my family and my personal life.
+            </p>
+
+            <p id="time" style="color:#6f4e37; font-weight:bold;"> Current Time: -- </p>
+            <p id="date" style="color:#6f4e37; font-weight:bold;">Current Date: --</p>
+
+            <button style=" background-color:#8b5e3c; color:white; border:none; padding:12px 25px; border-radius:5px; cursor:pointer;">
+                <a style="color:white;" href="biodataa.html" > Explore More</a>
+            </button>
+
+        </td>
+
+
+        <!-- IMAGE -->
+        <td width="40%" align="center">
+            <img src="imagess/gambar.jpg" width="280" style="border-radius:15px;">
+
+            <div style="text-align: center;">
+            <audio controls>
+                <source src="audioo/oMocUKU0tBuIMAFRfBaEiVhQDVEEgdf1uDwDEP.mp3" type="audio/ogg">
+                <source src="audioo/oMocUKU0tBuIMAFRfBaEiVhQDVEEgdf1uDwDEP.mp3" type="audio/mpeg">
+                    your browser does not support the audio element.
+            </audio>
+
+        </div>
+        </td>
+
+    </tr>
+</table>
+
+<!-- TIME SCRIPT -->
+<script>
+    function updateTime() {
+        var now = new Date();
+        document.getElementById("time").innerHTML =
+            "Current Time: " + now.toLocaleTimeString();
+    }
+    setInterval(updateTime, 1000);
+    updateTime();
+</script>
+
+<script>
+    function updateDate() {
+        var now = new Date();
+        var options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+        var dateStr = now.toLocaleDateString(undefined, options); // Format: Monday, December 24, 2025
+
+        document.getElementById("date").innerHTML = "Current Date: " + dateStr;
+    }
+
+    setInterval(updateDate, 1000);
+    updateDate();
+</script>
+
+<div style="height:30px;"></div>
+
+  <!-- MARQUEE -->
+<div class="sticky-marquee">
+<div><marquee style="color:#6f4e37; background-color:#6f4e375a; text-align:center;" loop="50"  >
+    <h3 align="center"><i> ~ This Website is developed for IMD318 Individual Assignment ~ </i></h3>
+</marquee></div>
+
+
+</body>
+</html>
